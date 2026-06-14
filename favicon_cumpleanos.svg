@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+
+  <!-- Fondo circular degradado -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a0a2e"/>
+      <stop offset="100%" stop-color="#05070f"/>
+    </radialGradient>
+    <radialGradient id="llama1" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#ffe600"/>
+      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="llama2" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#ff69b4" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#b400ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <circle cx="50" cy="50" r="50" fill="url(#bg)"/>
+
+  <!-- Borde neón -->
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#b400ff" stroke-width="1.5" opacity=".6"/>
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#00d4ff" stroke-width=".5" opacity=".4"/>
+
+  <!-- Base del pastel - capa inferior -->
+  <rect x="18" y="62" width="64" height="22" rx="5" fill="#1a0a3e" stroke="#b400ff" stroke-width="1.2"/>
+  <!-- Decoración capa inferior -->
+  <rect x="18" y="72" width="64" height="2" fill="#b400ff" opacity=".4"/>
+  <!-- Puntos decorativos -->
+  <circle cx="30" cy="73" r="2" fill="#ff69b4" opacity=".8"/>
+  <circle cx="42" cy="73" r="2" fill="#00d4ff" opacity=".8"/>
+  <circle cx="54" cy="73" r="2" fill="#ffe600" opacity=".8"/>
+  <circle cx="66" cy="73" r="2" fill="#ff006e" opacity=".8"/>
+  <circle cx="78" cy="73" r="2" fill="#00ff88" opacity=".8"/>
+
+  <!-- Capa superior del pastel -->
+  <rect x="24" y="50" width="52" height="16" rx="4" fill="#0c1225" stroke="#00d4ff" stroke-width="1.2"/>
+  <!-- Decoración capa superior -->
+  <rect x="24" y="58" width="52" height="1.5" fill="#00d4ff" opacity=".35"/>
+  <!-- Puntos decorativos capa superior -->
+  <circle cx="35" cy="59" r="1.8" fill="#ffe600" opacity=".9"/>
+  <circle cx="50" cy="59" r="1.8" fill="#ff69b4" opacity=".9"/>
+  <circle cx="65" cy="59" r="1.8" fill="#00ff88" opacity=".9"/>
+
+  <!-- Crema / glaseado superior -->
+  <path d="M24 50 Q30 44 36 50 Q42 44 48 50 Q54 44 60 50 Q66 44 72 50 L76 50 L76 52 L24 52 Z"
+        fill="#ff69b4" opacity=".7"/>
+  <path d="M24 50 Q30 45 36 50 Q42 45 48 50 Q54 45 60 50 Q66 45 72 50"
+        fill="none" stroke="#ffb3d9" stroke-width="1" opacity=".9"/>
+
+  <!-- Velas -->
+  <!-- Vela 1 izquierda -->
+  <rect x="34" y="36" width="5" height="16" rx="2" fill="#ff006e"/>
+  <rect x="35" y="37" width="1.5" height="14" rx="1" fill="#ff69b4" opacity=".5"/>
+
+  <!-- Vela 2 centro -->
+  <rect x="47" y="32" width="5" height="20" rx="2" fill="#00d4ff"/>
+  <rect x="48" y="33" width="1.5" height="18" rx="1" fill="#7ae8ff" opacity=".5"/>
+
+  <!-- Vela 3 derecha -->
+  <rect x="60" y="36" width="5" height="16" rx="2" fill="#ffe600"/>
+  <rect x="61" y="37" width="1.5" height="14" rx="1" fill="#fff176" opacity=".5"/>
+
+  <!-- Llamas velas -->
+  <!-- Llama vela 1 -->
+  <ellipse cx="36.5" cy="33" rx="3" ry="4.5" fill="#ffe600" opacity=".9"/>
+  <ellipse cx="36.5" cy="33.5" rx="1.8" ry="3" fill="#ffffff" opacity=".8"/>
+  <ellipse cx="36.5" cy="34" rx=".8" ry="1.5" fill="#fff9c4" opacity=".9"/>
+
+  <!-- Llama vela 2 (más grande, central) -->
+  <ellipse cx="49.5" cy="28.5" rx="3.5" ry="5" fill="#ff69b4" opacity=".9"/>
+  <ellipse cx="49.5" cy="29" rx="2" ry="3.5" fill="#ffe600" opacity=".85"/>
+  <ellipse cx="49.5" cy="29.5" rx="1" ry="2" fill="#ffffff" opacity=".9"/>
+
+  <!-- Llama vela 3 -->
+  <ellipse cx="62.5" cy="33" rx="3" ry="4.5" fill="#b400ff" opacity=".9"/>
+  <ellipse cx="62.5" cy="33.5" rx="1.8" ry="3" fill="#ff69b4" opacity=".8"/>
+  <ellipse cx="62.5" cy="34" rx=".8" ry="1.5" fill="#ffffff" opacity=".9"/>
+
+  <!-- Destellos / brillos -->
+  <circle cx="25" cy="30" r="1.5" fill="#ffe600" opacity=".7"/>
+  <circle cx="75" cy="28" r="1.2" fill="#ff69b4" opacity=".7"/>
+  <circle cx="20" cy="55" r="1" fill="#00d4ff" opacity=".6"/>
+  <circle cx="80" cy="58" r="1" fill="#00ff88" opacity=".6"/>
+  <circle cx="50" cy="18" r="1.5" fill="#ffffff" opacity=".5"/>
+
+</svg>

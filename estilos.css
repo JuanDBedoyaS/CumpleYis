@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box
+}
+
+html{
+    font-size:16px
+}
+
+body{
+    background:#0f050f;
+    min-height:100vh;
+    min-height:100dvh;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    font-family:'Segoe UI',system-ui,sans-serif;
+    overflow-x:hidden;
+    padding:1.5rem .75rem
+}
+
+@media(min-height:700px){
+    body{align-items:center}
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background-image:linear-gradient(rgba(255,0,110,.04)1px,transparent 1px),linear-gradient(90deg,rgba(255,0,110,.04)1px,transparent 1px);
+    background-size:35px 35px;pointer-events:none;z-index:0
+}
+
+canvas#fw{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:1
+}
+
+.corazones{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:2;
+    overflow:hidden
+}
+
+.corazon{
+    position:absolute;
+    animation:subir linear infinite;
+    opacity:0
+}
+
+@keyframes subir{0%{transform:translateY(100vh) rotate(0deg);opacity:.8}100%{transform:translateY(-120px) rotate(360deg);opacity:0}}
+.card{position:relative;z-index:10;max-width:480px;width:100%;background:rgba(20,10,20,.92);border:1px solid rgba(255,105,180,.3);border-radius:20px;padding:2rem 1.5rem;text-align:center;box-shadow:0 0 60px rgba(255,105,180,.1)}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#ff69b4,#ff006e,#ffb3d9,#ff69b4);border-radius:20px 20px 0 0}
+.badge{display:inline-block;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#ff69b4;border:1px solid rgba(255,105,180,.4);background:rgba(255,105,180,.08);padding:4px 14px;border-radius:20px;margin-bottom:1.25rem}
+.cake{font-size:3.5rem;margin-bottom:.75rem;display:block;animation:float 2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+h1{font-size:clamp(1.3rem,5vw,2.2rem);font-weight:800;line-height:1.15;margin-bottom:.35rem;background:linear-gradient(135deg,#ffffff 20%,#ff69b4 80%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nombre{font-size:clamp(1.5rem,6vw,2.6rem);font-weight:800;background:linear-gradient(135deg,#ff69b4,#ff006e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.25rem;animation:shimmer 3s ease-in-out infinite}
+@keyframes shimmer{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3)}}
+.linea{height:2px;width:90px;background:linear-gradient(90deg,#ff69b4,#ff006e,#ffb3d9);border-radius:2px;margin:.65rem auto;box-shadow:0 0 10px rgba(255,105,180,.5);animation:pulso 2s ease-in-out infinite}
+@keyframes pulso{0%,100%{opacity:.5;width:70px}50%{opacity:1;width:120px}}
+.flores{font-size:clamp(1rem,3vw,1.3rem);letter-spacing:.2rem;margin-bottom:.4rem;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.rol{font-size:clamp(.8rem,2.5vw,.9rem);color:#ff69b4;letter-spacing:.05em;margin-bottom:.25rem}
+.fecha{font-size:clamp(.7rem,2vw,.78rem);color:#6a3050;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.25rem}
+.msg{background:rgba(255,105,180,.05);border:1px solid rgba(255,105,180,.15);border-radius:12px;padding:1rem 1.1rem;font-size:clamp(.8rem,2.5vw,.88rem);color:#c490a0;line-height:1.75;margin-bottom:1.25rem;text-align:left}
+.msg strong{color:#f0d0e0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-bottom:1.25rem}
+.tag{font-size:clamp(9px,2vw,11px);padding:3px 10px;border-radius:20px;background:rgba(255,105,180,.08);border:1px solid rgba(255,105,180,.25);color:#ff69b4}
+.firma{font-size:clamp(.65rem,2vw,.75rem);color:#6a3050;letter-spacing:.04em}
+@media(max-width:360px){
+  .card{padding:1.5rem 1rem;border-radius:16px}
+  .cake{font-size:2.8rem}
+  .flores{letter-spacing:.1rem}
+  .msg{padding:.85rem .9rem}
+}
+@media(min-width:768px){
+  .card{padding:2.5rem 2.5rem;border-radius:24px}
+  .cake{font-size:4rem}
+  .flores{font-size:1.4rem;letter-spacing:.3rem}
+}
