@@ -29,6 +29,9 @@
           Gracias por ser esa gran amiga, por tu buena vibra y por la persona tan especial que eres. Que disfrutes muchísimo tu cumpleaños y que cada día de este nuevo año sea mejor que el anterior.<br><br>
           <strong>¡Feliz cumpleaños, Yis! 🎂🥳✨</strong>
         </div>
+
+        <button class="btn-sorpresa" id="btnSorpresa">🎁 ¡Haz clic para tu sorpresa especial! ✨</button>
+
         <div class="tags">
             <span class="tag">🧠 Psicóloga</span>
             <span class="tag">🌸 Rosado</span>
@@ -36,6 +39,25 @@
             <span class="tag">✨ Especial</span>
         </div>
         <div class="firma">Con mucho cariño · Juan Bedoya · 2026</div>
+    </div>
+
+    <div class="modal-overlay" id="modalSorpresa">
+        <div class="modal-content">
+            <button class="modal-close" id="btnClose">&times;</button>
+        
+            <div class="foto-container">
+                <img src="assets/yis.png" alt="Yisel Zapata" class="foto-cumple">
+            </div>
+
+            <div class="audio-container">
+                <p class="audio-title">🎵 Una canción para ti...</p>
+                <audio id="audioCumple" src="assets/quediostebendiga.mp3" controls></audio>
+            </div>
+
+            <div class="canvas-cake-wrapper">
+                <canvas id="cakeCanvas"></canvas>
+            </div>
+        </div>
     </div>
     <!--Para llamar a la logica-->
     <script src="scripts.js"></script>
